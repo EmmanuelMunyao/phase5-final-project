@@ -43,6 +43,26 @@ def test_list_stalls(client):
     assert isinstance(response.get_json(), list)
 
 
+def test_get_one_stall(client):
+    response = client.get("/stalls/1")
+
+    assert response.status_code == 200
+
+    data = response.get_json()
+
+    assert data["id"] == 1
+    assert data["name"]
+
+
+def test_get_one_stall_not_found(client):
+    response = client.get("/stalls/99999")
+
+    assert response.status_code == 404
+    assert response.get_json() == {
+        "error": "Stall not found"
+    }
+
+
 def test_create_stall(client):
     response = client.post(
         "/stalls",

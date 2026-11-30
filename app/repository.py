@@ -1,17 +1,24 @@
 import json
+import os
 from pathlib import Path
 
 
-DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "stalls.json"
+DEFAULT_DATA_FILE = (
+    Path(__file__).resolve().parent.parent / "data" / "stalls.json"
+)
+
+
+def get_data_file():
+    return Path(os.getenv("STALLS_DATA_FILE", DEFAULT_DATA_FILE))
 
 
 def load_data():
-    with DATA_FILE.open("r", encoding="utf-8") as file:
+    with get_data_file().open("r", encoding="utf-8") as file:
         return json.load(file)
 
 
 def save_data(data):
-    with DATA_FILE.open("w", encoding="utf-8") as file:
+    with get_data_file().open("w", encoding="utf-8") as file:
         json.dump(data, file, indent=2)
 
 
@@ -33,6 +40,7 @@ def create_stall(stall):
     save_data(data)
 
     return stall
+
 
 def get_stall(stall_id):
     data = load_data()

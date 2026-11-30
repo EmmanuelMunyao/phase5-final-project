@@ -1,10 +1,25 @@
+import json
+
 import pytest
 
 from app import create_app
 
 
 @pytest.fixture()
-def client():
+def client(tmp_path, monkeypatch):
+    source_file = "data/stalls.json"
+    test_data_file = tmp_path / "stalls.json"
+
+    with open(source_file, "r", encoding="utf-8") as file:
+        data = json.load(file)
+
+    test_data_file.write_text(
+        json.dumps(data, indent=2),
+        encoding="utf-8",
+    )
+
+    monkeypatch.setenv("STALLS_DATA_FILE", str(test_data_file))
+
     app = create_app()
     app.config.update(TESTING=True)
 

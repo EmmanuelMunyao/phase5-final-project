@@ -1,0 +1,34 @@
+{
+  "next_id": 1,
+  "next_user_id": 1,
+  "pests": [
+    {
+      "name": "bedbugs",
+      "price_per_room": 1500,
+      "re_entry_hours": 6
+    },
+    {
+      "name": "cockroaches",
+      "price_per_room": 800,
+      "re_entry_hours": 4
+    },
+    {
+      "name": "termites",
+      "price_per_room": 2500,
+      "re_entry_hours": 12
+    },
+    {
+      "name": "rats",
+      "price_per_room": 1000,
+      "re_entry_hours": 2
+    },
+    {
+      "name": "mosquitoes",
+      "price_per_room": 600,
+      "re_entry_hours": 2
+    }
+  ],
+  "sites": [],
+  "visits": [],
+  "users": []
+}

@@ -1,0 +1,70 @@
+{
+  "stalls": [
+    {
+      "name": "Goshen Stall",
+      "owner": "Goshen",
+      "location": "Karatina Market",
+      "id": 1
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 2
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 3
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 4
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 5
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 6
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 7
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 8
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 9
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 10
+    },
+    {
+      "name": "Fresh Produce",
+      "owner": "Brian Mwangi",
+      "location": "Karatina Market",
+      "id": 11
+    }
+  ]
+}

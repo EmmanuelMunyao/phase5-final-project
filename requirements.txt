@@ -1,3 +1,6 @@
 Flask
 pydantic
 pytest
+pytest-cov
+coverage
+pyflakes
